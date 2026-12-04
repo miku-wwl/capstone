@@ -12,6 +12,20 @@ Review the [Assessment 3 English report](../../docs/week04/Day05/Assessment3_Fin
 | Communication (LO5) | Rehearse the mechanism diagram, experiment matrix and three result charts. Check legibility and verify duration, recording and submission instructions with the current course material. |
 | Student authorship | Independently review the argument, add or revise wording as needed, verify sources, and prepare the required AI-use disclosure and private identity fields. |
 
+## Citation and claim verification
+
+Read [P09 Histrio](../LITERATURE_GUIDE.md#p09), PDF pp. 3–4, 9–10 and 13–14, and [P10 DBOS](../LITERATURE_GUIDE.md#p10), pp. 5–7. For each claim the student uses, check author order, year, venue, DOI or official identifier, locator and exact scope against the [original-source evidence matrix](../LITERATURE_GUIDE.md#paper-evidence-matrix). Then verify the separate code or archive that supports the Capstone claim.
+
+| Claim in the academic discussion | Source and scope to verify | Capstone evidence to check |
+|---|---|---|
+| Actor-based exactly-once processing and a banking experiment | P09 §§3.2, 6.3, 7.1–7.4. Internal inbox and effects are covered, while external HTTP messages can be lost. Full relevant passages are now available. | [T7](../../tests/Capstone.IntegrationTests/IdempotencyRecoveryTests.cs) and W4 test an external same-key retry after response loss. |
+| Durable workflow steps and compensation | P10 §§7–9. Use the 2026 CIDR programme and official proceedings link. The PDF's 2025 template entry and placeholder are unsuitable as citation metadata. | The [transfer service](../../src/Capstone.Postgres/TransferService.cs) uses an atomic result record and local savepoint. |
+| Observable retry effects and independent verification | [P07 Flux](../LITERATURE_GUIDE.md#p07), §§3–4 and 7, and [P15 WriteCheck](../LITERATURE_GUIDE.md#p15), §§2, 5–6. Separate symbolic serverless verification, engine final-state oracle and application trace audit. | [Ledger and receipt evidence](../../docs/week04/Day04/Analysis_Formal.json) gives two distinct correctness outcomes. |
+| Contention context and bounded contribution | [P04](../LITERATURE_GUIDE.md#p04) is abstract only. P08 is the published Styx copy. P11 is accessed through ETH with an ACM publication DOI. The targeted review uses 16 recent papers, while Assessment 1 counted 19 screened candidates. | [Workload code](../../experiments/Capstone.Experiments/WorkloadPlan.cs), frozen protocol and results support the case design within one database and offered rate. |
+| Implementation references | Assessment 1 cites PostgreSQL 18 for planning. For claims about the measured system, use the matching [PostgreSQL 17 isolation documentation](https://www.postgresql.org/docs/17/transaction-iso.html). The [Idempotency-Key header](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09) is cited as an Internet-Draft. | Use the pinned PostgreSQL 17.7 environment and the implemented key scope and response rules from the experimental evidence. |
+
+Record each student-verified claim and its locator before the Week12 review. Carry any genuine citation or scope issue to supervision for disposition in the submission copy.
+
 ## Proposed discussion
 
 1. Which claim or limitation needs stronger placement in the report?

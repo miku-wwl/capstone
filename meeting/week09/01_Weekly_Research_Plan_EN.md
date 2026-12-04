@@ -14,6 +14,10 @@ The runner separates the Pilot and Formal plans, verifies each starting state, r
 
 ## Required reading
 
+Read [P05 MD-ACC](../LITERATURE_GUIDE.md#p05), PDF pp. 7–9, 12–14 and 24–26, for measured contention and adaptation. Revisit [P16 RTSFaaS](../LITERATURE_GUIDE.md#p16), pp. 10–13, on skew and architecture limits. [P04](../LITERATURE_GUIDE.md#p04) motivates quantifying contention at abstract level. Use the frozen protocol for the actual hotspot, arrival and repeat assignment.
+
+For Week10, trace a shared seed and the W2/W4 matching to the formal plan. Use the five valid Pilot blocks to explain the precision calculation. Show how the Formal ten blocks produce 160 valid runs and why the 60-second measurement window defines the comparison.
+
 [Pilot report](../../docs/week03/Day06/06_Pilot实验与精度评估_CN.txt), [Formal protocol](../../docs/week04/Day01/01_正式实验协议_CN.txt), and the [experimental methodology report](02_Pilot_and_Formal_Experimental_Methodology_EN.docx).
 
 ## Source code references

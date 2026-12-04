@@ -19,6 +19,10 @@ Week03 discussion material. The [supervision outline](../../OUTLINE.md) contains
 
 **Actual historical experiment machine hours** were 3.0522 for the Pilot and 5.3620 for the Formal runs, totalling 8.4142 hours of recorded run time. See the [published analysis](../../docs/week04/Day04/04_统计分析与研究发现_CN.txt).
 
+## Reading within the weekly allowance
+
+Follow the [Week03–Week12 reading plan](../LITERATURE_GUIDE.md#ten-week-reading-and-supervision-plan). It assigns 21 of the existing 85 estimated hours to selected original passages. Use the other 64 hours for code and evidence walkthroughs, preparation, citation review and rehearsal. Keep one claim, exact source location, corresponding project evidence and a limitation in each week's notes. Use those notes in the Week10 consolidated discussion, then verify the citations in Week11 and the final evidence links in Week12.
+
 ## Dependencies and handover
 
 | When | Study activity and check |

@@ -1,6 +1,6 @@
 # MSE907 Capstone supervision outline
 
-[Research proposal](docs/week02/v1.2/) · [Learning guide](docs/LEARNING_GUIDE.md) · [Study and reproduction](README.md) · [Week03 timeline](meeting/week03/02_Project_Timeline_EN.md)
+[Research proposal](docs/week02/v1.2/) · [Learning guide](docs/LEARNING_GUIDE.md) · [Study and reproduction](README.md) · [Literature guide](meeting/LITERATURE_GUIDE.md) · [Week03 timeline](meeting/week03/02_Project_Timeline_EN.md)
 
 **Study title**  Evaluating Data Consistency and Performance Trade-offs in Financial Transaction Systems under Concurrent and Retry-Prone Workloads
 
@@ -32,6 +32,12 @@ Independent reading, source walkthroughs, technical verification, literature rev
 **Estimated student effort over ten weeks is 85 hours.** These are planning estimates for study, technical review and meeting preparation. Week10 allows extra time to verify the statistics and rehearse the five-topic review. The proposed meeting on 8 February falls outside the estimate.
 
 **Actual historical experiment machine hours** were 3.0522 for the Pilot and 5.3620 for the Formal runs, totalling 8.4142 hours. This run time is separate from student effort. See the [published analysis](docs/week04/Day04/04_统计分析与研究发现_CN.txt).
+
+## Reading and evidence for supervision
+
+The [ten-week reading plan](meeting/LITERATURE_GUIDE.md#ten-week-reading-and-supervision-plan) assigns one or two focus papers per week within the 85-hour estimate. Begin with the cited pages, then find the matching source code, test and archived outcome. Bring one finding and its limit to each discussion. During Weeks 06–09, keep those notes for the Week10 consolidated review.
+
+The [paper evidence matrix](meeting/LITERATURE_GUIDE.md#paper-evidence-matrix) identifies the actual Drive copies and formal citations. Fifteen papers have verified passages from archived PDFs. P04 supplies abstract-level background. The two foundational papers are public source readings. The [Week11 citation review](meeting/week11/01_Final_Research_Report_and_Presentation_Review_EN.md) and [Week12 checklist](meeting/week12/01_Final_Review_and_Project_Freeze_EN.md) carry the evidence into academic review and the proposed closure.
 
 ## Gantt chart
 

@@ -8,6 +8,12 @@ Week03, 30 November–6 December 2026. Prepared discussion draft.
 
 The study uses a local synthetic NZD transfer service. All four configurations share PostgreSQL READ COMMITTED, safety predicates, relative balance updates and one transaction per write attempt. Two independent switches supply A (both off), B (OCC), C (persistent key) and D (both). The research asks which correctness outcomes occur (RQ1), what performance costs appear under the defined workload (RQ2), and how the OCC × key throughput interaction differs between concurrent same-key delivery and response loss (RQ3). See the [research questions and their measures](../../docs/week02/v1.2/Day03/03_研究空白与研究问题_CN.txt).
 
+## What prior work leaves for this study
+
+Read [P13 Tang et al.](../LITERATURE_GUIDE.md#p13), PDF pp. 2–3 and 9–10, for the eight-application study and examples of separating validation from the protected write. Read [P16 RTSFaaS](../LITERATURE_GUIDE.md#p16), pp. 5 and 10–12, to see how distributed leases and skew affect the scope of an experiment. The first study motivates an atomic version predicate. The second gives a contrast in deployment and cost mechanisms. The documented gap is a matched study of application version validation and persistent HTTP intent on one safe baseline.
+
+Point to the guarded balance write in the [transfer service](../../src/Capstone.Postgres/TransferService.cs). Then show the [frozen workload and result](../../docs/week04/Day04/) to explain the difference between the shared financial outcome, performance at 120 requests/s, and the W2/W4 interaction. Use [the guide's evidence chains](../LITERATURE_GUIDE.md#from-literature-to-measured-results) to prepare a claim and limitation for each RQ.
+
 ## Implementation and evidence to walk through
 
 | Area | What to explain | Where to look |

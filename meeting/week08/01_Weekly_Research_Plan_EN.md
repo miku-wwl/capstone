@@ -14,6 +14,10 @@ The independent auditor reconstructs both accounting sides and ties client recei
 
 ## Required reading
 
+Read [P15 WriteCheck](../LITERATURE_GUIDE.md#p15), PDF pp. 2–3 and 6–9, for the final-state oracle and its coverage. Revisit [P07 Flux](../LITERATURE_GUIDE.md#p07), pp. 6–7 and 12, for observable retry effects. Compare what an engine schedule can establish with an application-level receipt and monetary effect check.
+
+For Week10, follow one logical ID across the ledger auditor and the run audit. Use T4 and T7 to contrast the common invariants with the request-level test. Demonstrate how both effects of a repeated intent can balance. Use T12 to point out the application seam and limit the database network claim.
+
 [Week03 correctness and fault record](../../docs/week03/Day05/05_正确性与故障注入验收_CN.txt), [test contract in the proposal protocol](../../docs/week02/v1.2/Day04/04_实验协议与实施计划_CN.txt), and the [correctness report](02_Correctness_Testing_and_Fault_Injection_EN.docx).
 
 ## Source code references

@@ -14,6 +14,10 @@ C and D claim a key scoped to the lab tenant and endpoint inside the business tr
 
 ## Required reading
 
+Read [P07 Flux](../LITERATURE_GUIDE.md#p07), PDF pp. 5–7 and 11–13, for retry-observability and verification scope. Read [P09 Histrio](../LITERATURE_GUIDE.md#p09), pp. 3–4, 6–10, 13–14 and 18, for actor messages, atomic processing and the banking case. Mark where Histrio's internal semantics end and external HTTP loss begins. RIFL and Beldi supply optional context on identity and replay.
+
+For Week10, trace a same-key request from acquisition to committed receipt, then reproduce the reasoning from T7 to W4. Use the W2/W4 duplicates in A/B versus C/D to explain how the local API guards a client intent. Identify separately a key claim racing with another attempt and a response being lost after commit.
+
 [Week03 durable-key evidence](../../docs/week03/Day04/04_幂等与事务恢复验证_CN.txt), the [recovery report](02_Persistent_Idempotency_and_Recovery_EN.docx), and the [literature synthesis on retry](../../docs/week02/v1.2/Day02/02_批判性文献综述_CN.txt).
 
 ## Source code references

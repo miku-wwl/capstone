@@ -14,6 +14,10 @@ Groups B and D read both account versions before writing. All four groups use co
 
 ## Required reading
 
+Read [P01 Huang et al.](../LITERATURE_GUIDE.md#p01), PDF pp. 9–15, to identify what changes when a concurrency benchmark leaves backoff or other implementation factors unmatched. Read [P03 Polaris](../LITERATURE_GUIDE.md#p03), pp. 5–10 and 14–16, to see what priority reservations change. Compare these engine mechanisms with the API's expected-version predicate and bounded transaction retry. Keep Plor and MD-ACC for support.
+
+For Week10, use T8 to explain why a change on the second account rolls back the first write. Then use the W1-high conflict denominator (5,681 per 149,668 B/D attempts) and +4.149 ms OCC main effect on conditional P95. Explain the observed cost at 120 requests/s and how an engine-level tail or capacity comparison would use other measures.
+
 [Week03 OCC evidence](../../docs/week03/Day03/03_OCC实现与验证_CN.txt), [v1.2 experiment protocol, shared SQL](../../docs/week02/v1.2/Day04/04_实验协议与实施计划_CN.txt), and the accompanying [OCC report](02_Optimistic_Concurrency_Control_EN.docx).
 
 ## Source code references
