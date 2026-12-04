@@ -1,6 +1,11 @@
 # Final review and research project freeze
 
-Week12, 1–7 February 2027. **Target date 7 February 2027.** Freeze readiness depends on completed student review, actual supervisor feedback and the academic requirements. Record the decision after the review.
+Week12, 1–7 February 2027 (NZ). Use this checklist for the student's final review and to prepare for the proposed closure meeting.
+
+- **7 February 2027 — Target Research Project Completion & Freeze.** Check the submission copies, research evidence, academic requirements and supervisor feedback received to date before recording freeze readiness.
+- **8 February 2027 — Proposed Final One-to-One Supervisor Meeting & Project Closure.** The first day of Week13 is reserved for this proposed review. The meeting and closure are subject to supervisor availability, feedback and institutional assessment requirements.
+
+The regular research and development schedule ends with Week12. Use the [Week12 bilingual script](02_Supervisor_Meeting_Script_EN_CN.docx) for the proposed 8 February meeting.
 
 ## Review the final package
 
@@ -17,9 +22,10 @@ Week12, 1–7 February 2027. **Target date 7 February 2027.** Freeze readiness d
 
 | Field | Actual record |
 |---|---|
-| Review date and private feedback reference | |
+| Actual meeting date and private feedback reference | |
 | Final repository revision and submission-copy identifiers | |
 | Remaining issues, owner and next action | |
-| Readiness decision and date | |
+| Freeze readiness and revision | |
+| Closure decision or next review date | |
 
-Open the [bilingual discussion script](02_Supervisor_Meeting_Script_EN_CN.docx) for the review. If a required check is open when the target arrives, record it and confirm the next decision date. Follow the official course arrangements for the student's recording and submission.
+If a required check is open when the freeze target arrives, record the issue with the identified revision. After any meeting, record the actual feedback and closure decision or agreed follow-up. Follow the official course arrangements for the student's recording and submission.

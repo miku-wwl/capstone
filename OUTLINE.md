@@ -14,24 +14,28 @@ Follow one shared PostgreSQL transaction from the API through the account and le
 
 ### Independent study and supervision
 
-Independent reading, source walkthroughs, technical verification, literature review and academic preparation continue through all ten weeks. Week06–Week09 are **Holiday / Self-directed Research** weeks with no supervisor meetings. Week10 is the first planned meeting after the break and reviews Weeks 06–10 together. There are six planned meeting weeks. Confirm actual dates through the usual supervision arrangements and record feedback after the meeting.
+Independent reading, source walkthroughs, technical verification, literature review and academic preparation continue through all ten weeks. Week06–Week09 are **Holiday / Self-directed Research** weeks with no supervisor meetings. Week10 is the first planned meeting after the break and reviews Weeks 06–10 together. Week12 covers the student's final review and preparation for the proposed closure meeting on 8 February. Record actual feedback after each meeting.
 
-| Week | Dates (NZ) | Research and implementation focus | Supervision |
-|---|---|---|---|
-| Week03 | 30 Nov–6 Dec 2026 | Implementation Outline and Timeline | Regular meeting |
-| Week04 | 7–13 Dec 2026 | System Architecture and Database Design | Regular meeting |
-| Week05 | 14–20 Dec 2026 | Financial Transactions and ACID | Regular meeting |
-| Week06 | 21–27 Dec 2026 | Optimistic Concurrency Control | Holiday / Self-directed Research |
-| Week07 | 28 Dec 2026–3 Jan 2027 | Persistent Idempotency and Recovery | Holiday / Self-directed Research |
-| Week08 | 4–10 Jan 2027 | Correctness Testing and Fault Injection | Holiday / Self-directed Research |
-| Week09 | 11–17 Jan 2027 | Pilot and Formal Experimental Methodology | Holiday / Self-directed Research |
-| Week10 | 18–24 Jan 2027 | Statistical Analysis and Research Findings | Consolidated review of Weeks 06–10 |
-| Week11 | 25–31 Jan 2027 | Final Research Report and Presentation | Regular meeting |
-| Week12 | 1–7 Feb 2027 | Final Review and Research Project Freeze | Final review |
+| Week | Dates (NZ) | Research and implementation focus | Supervision | Estimated student study and preparation hours |
+|---|---|---|---|---:|
+| Week03 | 30 Nov–6 Dec 2026 | Implementation Outline and Timeline | Regular meeting | 7 |
+| Week04 | 7–13 Dec 2026 | System Architecture and Database Design | Regular meeting | 8 |
+| Week05 | 14–20 Dec 2026 | Financial Transactions and ACID | Regular meeting | 7 |
+| Week06 | 21–27 Dec 2026 | Optimistic Concurrency Control | Holiday / Self-directed Research | 8 |
+| Week07 | 28 Dec 2026–3 Jan 2027 | Persistent Idempotency and Recovery | Holiday / Self-directed Research | 9 |
+| Week08 | 4–10 Jan 2027 | Correctness Testing and Fault Injection | Holiday / Self-directed Research | 9 |
+| Week09 | 11–17 Jan 2027 | Pilot and Formal Experimental Methodology | Holiday / Self-directed Research | 9 |
+| Week10 | 18–24 Jan 2027 | Statistical Analysis and Research Findings | Consolidated review of Weeks 06–10 | 12 |
+| Week11 | 25–31 Jan 2027 | Final Research Report and Presentation | Regular meeting | 9 |
+| Week12 | 1–7 Feb 2027 | Final Review and Research Project Freeze | Preparation for the proposed final meeting | 7 |
+
+**Estimated student effort over ten weeks is 85 hours.** These are planning estimates for study, technical review and meeting preparation. Week10 allows extra time to verify the statistics and rehearse the five-topic review. The proposed meeting on 8 February falls outside the estimate.
+
+**Actual historical experiment machine hours** were 3.0522 for the Pilot and 5.3620 for the Formal runs, totalling 8.4142 hours. This run time is separate from student effort. See the [published analysis](docs/week04/Day04/04_统计分析与研究发现_CN.txt).
 
 ## Gantt chart
 
-Bars refer to research or review windows. The Week10 marker denotes the week containing the consolidated meeting. The date marker for the freeze is the target on 7 February 2027.
+Bars refer to research or review windows. The Week10 marker denotes the week containing the consolidated meeting. The 7 February freeze target and the proposed 8 February supervisor meeting appear as separate date markers.
 
 ~~~mermaid
 gantt
@@ -60,10 +64,10 @@ gantt
     Week05 Regular meeting               :s05, 2026-12-14, 7d
     Consolidated Supervision Milestone (Week10) :milestone, s10, 2027-01-18, 0d
     Week11 Regular meeting               :s11, 2027-01-25, 7d
-    Week12 Final review                  :s12, 2027-02-01, 7d
+    Proposed final one-to-one meeting and closure :milestone, s13, 2027-02-08, 0d
     section Academic milestones
     Week11 Review report and presentation :a11, 2027-01-25, 7d
-    Final Research Freeze Milestone      :milestone, a12, 2027-02-07, 0d
+    Target research completion and freeze :milestone, a12, 2027-02-07, 0d
 ~~~
 
 ## Academic deliverables
@@ -83,6 +87,9 @@ gantt
 
 The [Week10 review](meeting/week10/) connects the themes from concurrency control to request identity, correctness verification, experimental evaluation and statistical findings. The [Assessment 3 report](docs/week04/Day05/) and [final presentation](docs/week04/Day06/) are the versions to review in Week11.
 
-## Final research project freeze
+## Research freeze and proposed closure
 
-**Target 7 February 2027.** Complete student review, address actual supervisor feedback, check academic and submission requirements, and confirm that the report, slides and identified research evidence agree. Use the [Week12 checklist](meeting/week12/01_Final_Review_and_Project_Freeze_EN.md) to record the decision when those conditions have been checked. The target is a project planning milestone. Confirm the official course submission requirements separately.
+- **7 February 2027 — Target Research Project Completion & Freeze.** Complete the student review, address supervisor feedback received to date, and check that the report, slides and evidence meet the applicable requirements. Use the [Week12 checklist](meeting/week12/01_Final_Review_and_Project_Freeze_EN.md) to record readiness.
+- **8 February 2027 — Proposed Final One-to-One Supervisor Meeting & Project Closure.** This falls on the first day of Week13 (NZ). Use the [Week12 bilingual script](meeting/week12/02_Supervisor_Meeting_Script_EN_CN.docx) to review the package and discuss closure. The meeting and closure are subject to supervisor availability, feedback and institutional assessment requirements.
+
+The ten-week research and development schedule ends on 7 February. The 8 February date is reserved for the proposed review meeting.
